@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1330" viewBox="0 0 1000 1330">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="14" y="10" width="410" height="227" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="31" y="37" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Клиенты</text>
+<text x="31" y="62" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">customers</text>
+<path d="M14 72 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="30" y="98" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="99" y="98" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="30" y="123" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="123" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">full_name</text>
+<text x="30" y="148" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">UQ</text>
+<text x="99" y="148" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">phone</text>
+<text x="30" y="173" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="173" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">email</text>
+<text x="30" y="198" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="198" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">birth_date</text>
+<text x="30" y="223" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="223" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">registered_at</text>
+<rect x="576" y="10" width="410" height="227" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="593" y="37" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Льготные документы</text>
+<text x="593" y="62" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">customer_documents</text>
+<path d="M576 72 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="592" y="98" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="661" y="98" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="592" y="123" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="123" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">customer_id</text>
+<text x="592" y="148" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="148" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">document_type</text>
+<text x="592" y="173" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="173" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">document_number</text>
+<text x="592" y="198" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="198" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">valid_until</text>
+<text x="592" y="223" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="223" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">verification_status</text>
+<rect x="576" y="304" width="410" height="302" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="593" y="331" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Ски-пассы</text>
+<text x="593" y="356" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">ski_passes</text>
+<path d="M576 366 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="592" y="392" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="661" y="392" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="592" y="417" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="417" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">customer_id</text>
+<text x="592" y="442" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="442" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">benefit_document_id</text>
+<text x="592" y="467" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="467" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">usage_type</text>
+<text x="592" y="492" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="492" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">usage_limit</text>
+<text x="592" y="517" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="517" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">valid_from</text>
+<text x="592" y="542" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="542" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">valid_until</text>
+<text x="592" y="567" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="567" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">access_level</text>
+<text x="592" y="592" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="592" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">status</text>
+<rect x="14" y="403" width="410" height="302" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="31" y="430" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Блокировки</text>
+<text x="31" y="455" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">access_blocks</text>
+<path d="M14 465 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="30" y="491" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="99" y="491" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="30" y="516" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="99" y="516" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">customer_id</text>
+<text x="30" y="541" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="99" y="541" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">ski_pass_id</text>
+<text x="30" y="566" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="99" y="566" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">credential_id</text>
+<text x="30" y="591" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="591" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">reason</text>
+<text x="30" y="616" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="616" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">starts_at</text>
+<text x="30" y="641" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="641" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">ends_at</text>
+<text x="30" y="666" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="666" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">created_by</text>
+<text x="30" y="691" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="691" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">created_at</text>
+<rect x="576" y="680" width="410" height="202" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="593" y="707" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">RFID-карты</text>
+<text x="593" y="732" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">pass_credentials</text>
+<path d="M576 742 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="592" y="768" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="661" y="768" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="592" y="793" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="793" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">ski_pass_id</text>
+<text x="592" y="818" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">UQ</text>
+<text x="661" y="818" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">credential_uid</text>
+<text x="592" y="843" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="843" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">status</text>
+<text x="592" y="868" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="868" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">issued_at</text>
+<rect x="14" y="824" width="410" height="202" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="31" y="851" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Турникеты</text>
+<text x="31" y="876" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">turnstiles</text>
+<path d="M14 886 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="30" y="912" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="99" y="912" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="30" y="937" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="99" y="937" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">lift_id</text>
+<text x="30" y="962" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">UQ</text>
+<text x="99" y="962" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">serial_number</text>
+<text x="30" y="987" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="987" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">lane_type</text>
+<text x="30" y="1012" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="1012" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">in_service</text>
+<rect x="14" y="1107" width="410" height="152" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="31" y="1134" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Подъёмники</text>
+<text x="31" y="1159" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">lifts</text>
+<path d="M14 1169 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="30" y="1195" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="99" y="1195" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="30" y="1220" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">UQ</text>
+<text x="99" y="1220" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">name</text>
+<text x="30" y="1245" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="99" y="1245" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">status</text>
+<rect x="576" y="957" width="410" height="302" fill="white" stroke="black" stroke-width="2.4"/>
+<text x="593" y="984" text-anchor="start" font-size="23" font-family="DejaVu Sans" font-weight="700" fill="#101010">Проходы и отказы</text>
+<text x="593" y="1009" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">access_events</text>
+<path d="M576 1019 h410" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="592" y="1045" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">PK</text>
+<text x="661" y="1045" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">id</text>
+<text x="592" y="1070" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="1070" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">turnstile_id</text>
+<text x="592" y="1095" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010">FK</text>
+<text x="661" y="1095" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">credential_id</text>
+<text x="592" y="1120" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1120" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">unknown_uid</text>
+<text x="592" y="1145" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1145" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">device_event_id</text>
+<text x="592" y="1170" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1170" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">device_time</text>
+<text x="592" y="1195" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1195" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">decided_at</text>
+<text x="592" y="1220" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1220" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">status</text>
+<text x="592" y="1245" text-anchor="start" font-size="17" font-family="DejaVu Sans" font-weight="700" fill="#101010"></text>
+<text x="661" y="1245" text-anchor="start" font-size="20" font-family="DejaVu Sans Mono" font-weight="400" fill="#101010">reason_code</text>
+<path d="M424 132 H576" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="435" y="123" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">1</text>
+<text x="565" y="123" text-anchor="end" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M762 237 V304" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="772" y="259" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..1</text>
+<text x="772" y="295" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M335 237 V345 H576" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="345" y="263" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">1</text>
+<text x="565" y="335" text-anchor="end" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M134 237 V403" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="144" y="259" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..1</text>
+<text x="144" y="394" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M424 513 H576" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="435" y="504" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<text x="565" y="504" text-anchor="end" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..1</text>
+<path d="M424 648 H501 V762 H576" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="434" y="639" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<text x="565" y="753" text-anchor="end" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..1</text>
+<path d="M763 606 V680" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="773" y="628" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">1</text>
+<text x="773" y="671" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M763 882 V957" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="773" y="904" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..1</text>
+<text x="773" y="948" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M424 992 H576" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="435" y="983" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">1</text>
+<text x="565" y="983" text-anchor="end" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<path d="M205 1026 V1107" stroke="black" stroke-width="2.1" fill="none"/>
+<text x="215" y="1048" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">0..N</text>
+<text x="215" y="1098" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="700" fill="#101010">1</text>
+<text x="14" y="1294" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="400" fill="#101010">PK — первичный ключ      FK — внешний ключ      UQ — уникальное поле</text>
+<text x="14" y="1320" text-anchor="start" font-size="19" font-family="DejaVu Sans" font-weight="400" fill="#101010">0..1 — ноль или один      0..N — ноль или больше      1 — ровно один</text>
+</svg>
