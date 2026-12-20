@@ -1,0 +1,7 @@
+fastapi==0.118.0
+pydantic==2.11.9
+uvicorn==0.37.0
+psycopg[binary]==3.2.12
+httpx==0.28.1
+pytest==8.4.2
+anyio==4.11.0

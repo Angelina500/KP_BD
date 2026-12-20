@@ -1,0 +1,70 @@
+name: ski-resort-course-lectures
+x-runtime: &runtime
+  build: .
+  init: true
+
+x-client: &client
+  PGHOST: db
+  PGPORT: "5432"
+  PGDATABASE: ski_resort
+  APP_PASSWORD: ${APP_PASSWORD:?Generate .env first}
+
+x-maintenance: &maintenance
+  <<: *client
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate .env first}
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ski_resort
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate .env first}
+      TZ: Europe/Moscow
+    command: ["postgres", "-c", "timezone=Europe/Moscow"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${DB_PORT:-55432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d ski_resort"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+
+  setup:
+    <<: *runtime
+    environment: *maintenance
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "tools.manage", "setup"]
+
+  app:
+    <<: *runtime
+    environment: *client
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+
+  lab:
+    <<: *runtime
+    profiles: ["lab"]
+    user: "${LOCAL_UID:-10001}:${LOCAL_GID:-10001}"
+    environment: *maintenance
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    entrypoint: ["python", "-m", "tools.manage"]
+    command: ["test"]
+    volumes:
+      - ./results:/results
+
+volumes:
+  pgdata:
