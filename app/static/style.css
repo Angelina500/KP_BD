@@ -1,0 +1,435 @@
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+:root {
+  --blue: #2463a5;
+  --ink: #163b6a;
+  --muted: #50739b;
+  --line: #d5e2f1;
+  --paper: #f1f6fc;
+  --soft: #e5effa;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background-color: #fff;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.67), rgba(255, 255, 255, 0.67)),
+    url("mountains.webp");
+  background-position: center bottom;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font:
+    15px/1.5 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+.wrap {
+  width: min(1140px, 93%);
+  margin: auto;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.top,
+.brand,
+nav,
+.heading,
+.line,
+.chips,
+.filters,
+.pager {
+  display: flex;
+  align-items: center;
+}
+.top {
+  min-height: 76px;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  font-size: 21px;
+  font-weight: 720;
+  letter-spacing: -0.7px;
+  gap: 10px;
+  white-space: nowrap;
+}
+.brand svg {
+  width: 37px;
+  color: var(--blue);
+}
+nav {
+  gap: 4px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+button,
+a {
+  cursor: pointer;
+  transition: background 0.15s;
+  border: 0;
+  text-decoration: none;
+}
+button {
+  color: var(--ink);
+  padding: 10px 16px;
+  font-weight: 600;
+  background: var(--soft);
+  border-radius: 8px;
+}
+nav button,
+.link,
+a {
+  color: var(--muted);
+  background: none;
+  font-weight: 600;
+}
+nav button.selected,
+button:hover {
+  background: var(--soft);
+  color: var(--blue);
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.heading,
+.line,
+.pager {
+  justify-content: space-between;
+  gap: 12px;
+}
+.heading {
+  margin: 32px 0 22px;
+}
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.24;
+  letter-spacing: -0.03em;
+}
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 21px;
+}
+#connection,
+.hint,
+.pager {
+  font-size: 14px;
+  color: var(--muted);
+}
+#connection:before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: transparent;
+  border: 1px solid var(--blue);
+  border-radius: 50%;
+  margin-right: 8px;
+}
+#connection.up:before {
+  background: var(--blue);
+}
+.grid {
+  display: grid;
+  grid-template-columns: 0.93fr 1.15fr;
+  gap: 22px;
+}
+.box {
+  padding: 26px 28px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  min-width: 0;
+}
+label {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 18px;
+}
+select,
+input {
+  font-weight: 400;
+  background: #fff;
+  color: var(--ink);
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  height: 44px;
+  font-size: 15px;
+}
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+#uid {
+  font: 600 16px monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.chips {
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.chips button {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 9px;
+  border-radius: 6px;
+}
+.primary {
+  color: white;
+  background: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 17px;
+  margin-top: 23px;
+}
+/* Один цикл: приложить карту — убрать карту. */
+.reader-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 23px;
+}
+.reader-actions .primary {
+  margin-top: 0;
+  flex: 1;
+  width: auto;
+}
+.reader-actions #removeCard {
+  flex-shrink: 0;
+}
+.reader-state {
+  margin: 9px 0 0;
+}
+@media (max-width: 480px) {
+  .reader-actions {
+    flex-direction: column;
+  }
+}
+.primary span {
+  font-size: 20px;
+  line-height: 1;
+}
+.primary:hover {
+  color: white;
+  background: var(--blue);
+  filter: brightness(0.92);
+}
+.warning,
+.warning:hover {
+  background: var(--blue);
+}
+/* Белый фон и рисунок пользователя. Без цветовой смены при ответе сервера. */
+.landscape {
+  position: relative;
+  overflow: hidden;
+  padding: 38px;
+  min-height: 340px;
+  background-color: #fff;
+  background-image: linear-gradient(to bottom, #fff 0%, rgba(255, 255, 255, 0.95) 23%,
+    rgba(255, 255, 255, 0.5) 43%, rgba(255, 255, 255, 0) 65%),
+    url("mountains.webp");
+  background-position: center, center bottom;
+  background-size: 100% 100%, 100% auto;
+  background-repeat: no-repeat;
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 650;
+  color: var(--blue);
+}
+.resultText strong {
+  display: block;
+  font-size: clamp(28px, 2.7vw, 39px);
+  line-height: 1.15;
+  letter-spacing: -1.3px;
+  margin: 12px 0;
+}
+.resultText p {
+  max-width: 380px;
+  color: var(--muted);
+  margin: 5px 0 14px;
+}
+/* Разрешение и отказ различаются надписью, а не новым цветом. */
+.yes strong,
+.no strong,
+.link,
+#error,
+output.bad {
+  color: var(--blue);
+}
+.no strong,
+output.bad {
+  font-weight: 700;
+}
+.tablebox {
+  margin: 22px 0 40px;
+  padding-top: 18px;
+}
+.sheet {
+  overflow: auto;
+  margin-top: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  padding: 12px 13px;
+  border-bottom: 1px solid var(--line);
+}
+th {
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--paper);
+  color: var(--muted);
+}
+td span {
+  padding: 4px 9px;
+  font-size: 13px;
+  border-radius: 5px;
+  background: var(--soft);
+  color: var(--blue);
+  font-weight: 600;
+}
+td span.red {
+  background: #fff;
+  color: var(--blue);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+.desk {
+  grid-template-columns: 1fr 1fr;
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+output {
+  display: block;
+  color: var(--blue);
+  font-weight: 600;
+  margin-top: 10px;
+}
+.filters {
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+.filters label {
+  margin: 0;
+  flex: 1;
+  min-width: 140px;
+}
+.filters button {
+  height: 44px;
+}
+.pager {
+  margin-top: 22px;
+}
+#report {
+  max-width: 100%;
+}
+#arglabel {
+  flex: 0 1 165px;
+}
+@media (max-width: 850px) {
+  .top {
+    flex-wrap: wrap;
+    padding: 16px 0 10px;
+  }
+  .top nav {
+    order: 3;
+    overflow: auto;
+    width: 100%;
+  }
+  nav button {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .grid,
+  .desk {
+    grid-template-columns: 1fr;
+  }
+  .box {
+    padding: 20px;
+  }
+  .landscape {
+    min-height: 313px;
+  }
+  .heading {
+    margin: 24px 0 18px;
+    flex-wrap: wrap;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+  .link {
+    padding: 0;
+  }
+  .filters label {
+    max-width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  .top nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  nav button {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .resultText p {
+    font-size: 14px;
+  }
+  .chips button {
+    font-size: 11px;
+  }
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .filters label {
+    min-width: 0;
+  }
+}

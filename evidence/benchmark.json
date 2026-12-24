@@ -1,0 +1,128 @@
+{
+  "pg": "16.2",
+  "rows_added": 120000,
+  "rows_total": 121920,
+  "parameters": {
+    "pass_id": 356,
+    "gate_id": 4,
+    "reason": "UNKNOWN_CARD"
+  },
+  "shared_buffers": "128MB",
+  "measurements": [
+    {
+      "query": 8,
+      "stage": "before",
+      "ms": 9.326,
+      "hits": 1630,
+      "reads": 0,
+      "rows": 1,
+      "series": [
+        9.151,
+        10.777,
+        12.021,
+        9.326,
+        9.307
+      ]
+    },
+    {
+      "query": 9,
+      "stage": "before",
+      "ms": 13.679,
+      "hits": 1741,
+      "reads": 0,
+      "rows": 20,
+      "series": [
+        18.797,
+        13.679,
+        28.535,
+        11.913,
+        11.846
+      ]
+    },
+    {
+      "query": 10,
+      "stage": "before",
+      "ms": 21.496,
+      "hits": 1647,
+      "reads": 0,
+      "rows": 20,
+      "series": [
+        21.577,
+        23.669,
+        20.69,
+        21.496,
+        21.454
+      ]
+    },
+    {
+      "query": 8,
+      "stage": "after",
+      "ms": 0.024,
+      "hits": 7,
+      "reads": 0,
+      "rows": 1,
+      "series": [
+        0.037,
+        0.028,
+        0.024,
+        0.022,
+        0.024
+      ]
+    },
+    {
+      "query": 9,
+      "stage": "after",
+      "ms": 0.077,
+      "hits": 67,
+      "reads": 0,
+      "rows": 20,
+      "series": [
+        0.077,
+        0.321,
+        0.061,
+        0.536,
+        0.057
+      ]
+    },
+    {
+      "query": 10,
+      "stage": "after",
+      "ms": 0.029,
+      "hits": 10,
+      "reads": 0,
+      "rows": 20,
+      "series": [
+        0.035,
+        0.034,
+        0.029,
+        0.027,
+        0.025
+      ]
+    }
+  ],
+  "insert_before": {
+    "ms": 5.827,
+    "series": [
+      4.571,
+      5.274,
+      5.827,
+      6.887,
+      10.018
+    ]
+  },
+  "insert_after": {
+    "ms": 13.036,
+    "series": [
+      13.036,
+      10.81,
+      15.606,
+      9.029,
+      13.853
+    ]
+  },
+  "index_bytes": {
+    "evt_card_ok": 3506176,
+    "evt_gate_time": 4964352,
+    "evt_denial": 598016
+  }
+}
