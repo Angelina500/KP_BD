@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Северный склон · Система доступа</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg viewBox="0 0 42 36" aria-hidden="true">
+            <path fill="currentColor" d="M1 33 20 2l6 10-5 8-2-4-10 17Z" />
+            <path fill="currentColor" d="M14 33 29 9l13 24H30l-4-7-4 7Z" /></svg
+          >Северный склон
+        </div>
+        <nav aria-label="Разделы">
+          <button data-tab="scan" class="selected">Турникет</button
+          ><button data-tab="desk">Касса</button><button data-tab="journal">Журнал</button
+          ><button data-tab="reports">Отчёты</button>
+        </nav>
+        <a href="/docs" target="_blank" rel="noopener">API</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1 id="page">Контроль прохода</h1>
+        <span id="connection" role="status">Подключение…</span>
+      </div>
+      <section id="scan">
+        <div class="grid">
+          <form class="box" id="swipe">
+            <h2>Считывание карты</h2>
+            <label>Турникет<select id="gate" required></select></label>
+            <label
+              >Идентификатор RFID-карты<input
+                id="uid"
+                required
+                value="DEMO-10"
+                maxlength="64"
+                pattern="[A-Za-z0-9_\-]{3,64}"
+                autocomplete="off"
+            /></label>
+            <div class="chips">
+              <button type="button" data-uid="DEMO-10">10 поездок</button
+              ><button type="button" data-uid="DEMO-VIP">VIP</button
+              ><button type="button" data-uid="DEMO-DAY">По дням</button
+              ><button type="button" data-uid="DEMO-STOP">Блокировка</button>
+            </div>
+            <div class="reader-actions">
+              <button class="primary" id="send" type="submit">Приложить карту <span>→</span></button>
+              <button id="removeCard" type="button" disabled>Убрать карту</button>
+            </div>
+            <p class="hint reader-state" id="readerState" role="status">Считыватель свободен.</p>
+          </form>
+          <div class="box landscape" id="result" aria-live="polite">
+            <div class="resultText">
+              <span class="eyebrow" id="resultUid">СИСТЕМА ДОСТУПА</span
+              ><strong id="verdict">Ожидание карты</strong>
+              <p id="message">Выберите вход и приложите карту. Решение сервера появится здесь.</p>
+              <button id="retry" hidden>Повторить отправку</button>
+            </div>
+          </div>
+        </div>
+        <div class="box tablebox">
+          <div class="line">
+            <h2>Последние проходы и отказы</h2>
+            <button class="link" data-tab="journal">Весь журнал →</button>
+          </div>
+          <div id="recent" class="sheet"></div>
+        </div>
+      </section>
+      <section id="desk" hidden>
+        <div class="grid desk">
+          <form class="box" id="customer">
+            <h2>1. Регистрация гостя</h2>
+            <label
+              >Фамилия и имя<input
+                required
+                name="full_name"
+                minlength="2"
+                maxlength="150"
+                placeholder="Елена Романова"
+            /></label>
+            <label
+              >Телефон<input
+                required
+                name="phone"
+                placeholder="+79001234567"
+                pattern="\+[0-9]{10,15}"
+            /></label>
+            <label>Дата рождения<input type="date" name="birth_date" required /></label>
+            <label>Электронная почта<input type="email" name="email" /></label>
+            <button class="primary">Зарегистрировать</button><output></output>
+          </form>
+          <form class="box" id="issue">
+            <h2>2. Выдача ски-пасса</h2>
+            <div class="pair">
+              <label
+                >Номер клиента<input type="number" min="1" name="customer_id" value="1" required
+              /></label>
+              <label>Новый UID<input name="uid" placeholder="CARD-101" required /></label>
+            </div>
+            <div class="pair">
+              <label
+                >Тариф<select name="usage_type" id="usage">
+                  <option value="RIDES">Поездки</option>
+                  <option value="DAYS">Дни</option>
+                  <option value="UNLIMITED">Безлимит</option>
+                </select></label
+              >
+              <label
+                >Лимит<input
+                  id="quota"
+                  type="number"
+                  min="1"
+                  value="10"
+                  name="usage_limit"
+                  required
+              /></label>
+            </div>
+            <div class="pair">
+              <label>Начало<input type="date" name="valid_from" id="from" required /></label
+              ><label>Окончание<input type="date" name="valid_until" id="until" required /></label>
+            </div>
+            <div class="pair">
+              <label
+                >Доступ<select name="access_level">
+                  <option value="STANDARD">Обычный</option>
+                  <option>VIP</option>
+                </select></label
+              >
+              <label
+                >№ документа льготы<input
+                  name="benefit_document_id"
+                  type="number"
+                  min="1"
+                  placeholder="Если есть"
+              /></label>
+            </div>
+            <button class="primary">Выдать карту</button><output></output>
+          </form>
+          <form class="box" id="replace">
+            <h2>Перевыпуск карты</h2>
+            <label>Номер ски-пасса<input name="pass_id" type="number" min="1" required /></label>
+            <div class="pair">
+              <label>Старый UID<input name="old_uid" required /></label
+              ><label>Новый UID<input name="new_uid" required /></label>
+            </div>
+            <button class="primary">Заменить карту</button><output></output>
+          </form>
+          <form class="box" id="block">
+            <h2>Блокировка</h2>
+            <div class="pair">
+              <label
+                >Объект<select name="target">
+                  <option value="customer_id">Клиент</option>
+                  <option value="ski_pass_id">Ски-пасс</option>
+                  <option value="credential_id">Карта</option>
+                </select></label
+              ><label>Номер объекта<input type="number" min="1" name="target_id" required /></label>
+            </div>
+            <div class="pair">
+              <label>Причина<input name="reason" required /></label
+              ><label>Оператор<input name="created_by" required /></label>
+            </div>
+            <button class="primary warning">Заблокировать</button><output></output>
+          </form>
+        </div>
+        <p class="hint">
+          Запрет для клиента можно снять через API. Запрет для карты или ски-пасса постоянный.
+        </p>
+      </section>
+      <section id="journal" hidden>
+        <div class="box">
+          <div class="filters">
+            <label
+              >Раздел<select id="entity">
+                <option value="events">Проходы</option>
+                <option value="customers">Клиенты</option>
+                <option value="passes">Ски-пассы</option>
+                <option value="cards">Карты</option>
+                <option value="documents">Документы</option>
+                <option value="blocks">Блокировки</option>
+                <option value="gates">Турникеты</option>
+                <option value="lifts">Подъёмники</option>
+              </select></label
+            >
+            <label>Поиск<input type="search" id="query" placeholder="Введите значение" /></label>
+            <label
+              >Сортировка<select id="sort">
+                <option value="desc">Сначала новые</option>
+                <option value="asc">Сначала старые</option>
+              </select></label
+            >
+            <button id="search">Найти</button>
+          </div>
+          <div id="items" class="sheet"></div>
+          <div class="pager">
+            <button id="prev">← Назад</button><span id="pos"></span
+            ><button id="next">Далее →</button>
+          </div>
+        </div>
+      </section>
+      <section id="reports" hidden>
+        <div class="box">
+          <div class="filters">
+            <label>Отчёт<select id="report"></select></label>
+            <label id="arglabel" hidden><span id="argname"></span><input id="arg" /></label>
+            <button id="build">Показать</button>
+          </div>
+          <div id="data" class="sheet"></div>
+          <div class="pager">
+            <button id="rprev">← Назад</button><span id="rpos"></span
+            ><button id="rnext">Далее →</button>
+          </div>
+        </div>
+      </section>
+      <p id="error" role="alert"></p>
+    </main>
+    <script src="/static/main.js"></script>
+  </body>
+</html>

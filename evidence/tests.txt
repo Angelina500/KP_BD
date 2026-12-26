@@ -1,0 +1,39 @@
+Применена 001_core.sql
+Применена 002_gate_service.sql
+Применена 003_rules.sql
+Применена 004_demo.sql
+Применена 005_reports.sql
+Применена 006_indexes.sql
+Схема готова
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/scratch/464fc9d76921/project/ski-resort
+collecting ... collected 25 items
+
+tests/test_system.py::test_migration_and_replay PASSED                   [  4%]
+tests/test_system.py::test_crud_paging_sort_and_validation PASSED        [  8%]
+tests/test_system.py::test_lifts_gates_documents PASSED                  [ 12%]
+tests/test_system.py::test_bad_limit_or_dates[changes0] PASSED           [ 16%]
+tests/test_system.py::test_bad_limit_or_dates[changes1] PASSED           [ 20%]
+tests/test_system.py::test_bad_limit_or_dates[changes2] PASSED           [ 24%]
+tests/test_system.py::test_bad_limit_or_dates[changes3] PASSED           [ 28%]
+tests/test_system.py::test_bad_limit_or_dates[changes4] PASSED           [ 32%]
+tests/test_system.py::test_bad_limit_or_dates[changes5] PASSED           [ 36%]
+tests/test_system.py::test_pass_update_delete_audit PASSED               [ 40%]
+tests/test_system.py::test_savepoints_batch_and_structural_rollback PASSED [ 44%]
+tests/test_system.py::test_issue_rollback_includes_audit PASSED          [ 48%]
+tests/test_system.py::test_reissue_rollback_and_success PASSED           [ 52%]
+tests/test_system.py::test_access_idempotency_reentry PASSED             [ 56%]
+tests/test_system.py::test_blocks_vip_unknown_expiry PASSED              [ 60%]
+tests/test_system.py::test_days_last_day_and_rides PASSED                [ 64%]
+tests/test_system.py::test_one_active_card_and_access_rights PASSED      [ 68%]
+tests/test_system.py::test_reports_fixed_history PASSED                  [ 72%]
+tests/test_system.py::test_refresh PASSED                                [ 76%]
+tests/test_system.py::test_two_connections PASSED                        [ 80%]
+tests/test_system.py::test_block_card_and_journal PASSED                 [ 84%]
+tests/test_system.py::test_interval_and_ignored_denials[295-DENIED] PASSED [ 88%]
+tests/test_system.py::test_interval_and_ignored_denials[300-APPROVED] PASSED [ 92%]
+tests/test_system.py::test_simultaneous_swipes[True] PASSED              [ 96%]
+tests/test_system.py::test_simultaneous_swipes[False] PASSED             [100%]
+
+============================== 25 passed in 4.67s ==============================
